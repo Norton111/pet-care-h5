@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no,viewport-fit=cover">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="format-detection" content="telephone=no">
+  <title>与你同行 · 关爱每一个小生命</title>
+  <meta name="description" content="一段关于领养、陪伴、科学喂养与流浪动物关怀的温暖故事长卷">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 横屏提示 -->
+<div id="rotate-tip">
+  <div class="rotate-icon">📱</div>
+  <p>请将手机旋转至横屏<br>获得最佳浏览体验</p>
+</div>
+
+<!-- 进度条 -->
+<div id="progress-bar"></div>
+
+<!-- 音乐按钮 -->
+<button id="music-btn" title="背景音乐">
+  <svg viewBox="0 0 24 24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55C7.79 13 6 14.79 6 17s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
+</button>
+
+<!-- 章节导航点 -->
+<nav id="nav-dots">
+  <button class="nav-dot active" data-scene="0"><span class="nav-label">封面</span></button>
+  <button class="nav-dot" data-scene="1"><span class="nav-label">领养故事</span></button>
+  <button class="nav-dot" data-scene="2"><span class="nav-label">科学喂养</span></button>
+  <button class="nav-dot" data-scene="3"><span class="nav-label">一生陪伴</span></button>
+  <button class="nav-dot" data-scene="4"><span class="nav-label">流浪关怀</span></button>
+  <button class="nav-dot" data-scene="5"><span class="nav-label">影像记录</span></button>
+  <button class="nav-dot" data-scene="6"><span class="nav-label">萌宠画廊</span></button>
+  <button class="nav-dot" data-scene="7"><span class="nav-label">深度阅读</span></button>
+  <button class="nav-dot" data-scene="8"><span class="nav-label">趣味测验</span></button>
+  <button class="nav-dot" data-scene="9"><span class="nav-label">爱的承诺</span></button>
+</nav>
+
+<!-- ====== 主横向滚动容器 ====== -->
+<div id="scroll-wrapper">
+
+  <!-- 场景 1：封面 -->
+  <section class="scene" id="scene-cover">
+    <div class="scene-bg"></div>
+    <!-- 爪印粒子 -->
+    <div class="paw-particle" style="left:10%;top:20%;animation-delay:0s">🐾</div>
+    <div class="paw-particle" style="left:25%;top:60%;animation-delay:1s">🐾</div>
+    <div class="paw-particle" style="left:50%;top:30%;animation-delay:2s">🐾</div>
+    <div class="paw-particle" style="left:70%;top:70%;animation-delay:3s">🐾</div>
+    <div class="paw-particle" style="left:85%;top:25%;animation-delay:4s">🐾</div>
+    <div class="paw-particle" style="left:40%;top:80%;animation-delay:1.5s">🐾</div>
+    <div class="paw-particle" style="left:60%;top:15%;animation-delay:2.5s">🐾</div>
+    <div class="paw-particle" style="left:15%;top:45%;animation-delay:3.5s">🐾</div>
+    <div class="cover-content">
+      <h1 class="cover-title">与你同行</h1>
+      <p class="cover-subtitle">每一个小生命，都值得被温柔以待</p>
+      <button class="cover-btn" id="start-btn">开始探索 →</button>
+    </div>
+    <div class="scroll-arrow">
+      <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+      <span>滑动</span>
+    </div>
+  </section>
+
+  <!-- 场景 2：领养故事 -->
+  <section class="scene story-scene" id="scene-adopt">
+    <div class="scene-bg" style="background-image:url('assets/images/scene-adopt.jpg')"></div>
+    <div class="click-hint" id="hint-adopt">👆 点击画面，了解领养故事</div>
+    <div class="story-overlay">
+      <div class="story-text-box" id="story-adopt-box">
+        <h3>🏠 领养代替购买</h3>
+        <p>在城市的角落，有无数双期盼的眼睛。每一只等待领养的毛孩子，都曾被遗弃或走失。当你推开收容所的门，选择给它一个家，你不仅拯救了一个生命，更收获了世间最纯粹的爱。</p>
+        <div class="story-quote">"你不是它的全世界，但你是它唯一的世界。"</div>
+      </div>
+    </div>
+    <div class="scroll-arrow">
+      <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+    </div>
+  </section>
+
+  <!-- 场景 3：科学喂养 -->
+  <section class="scene story-scene" id="scene-feeding">
+    <div class="scene-bg" style="background-image:url('assets/images/scene-feeding.jpg')"></div>
+    <div class="click-hint" id="hint-feeding">👆 点击画面，了解科学喂养</div>
+    <div class="story-overlay">
+      <div class="story-text-box" id="story-feeding-box">
+        <h3>🍽️ 科学喂养指南</h3>
+        <p>爱它，就给它最合适的营养。幼猫幼犬需要高蛋白高热量的专用粮，成年后要根据体重调整食量。记住：巧克力、葡萄、洋葱对毛孩子是致命的！定期体检、按时驱虫、合理膳食，才是真正的爱。</p>
+        <div class="story-quote">"科学喂养，是对生命最基本的尊重。"</div>
+      </div>
+    </div>
+    <div class="scroll-arrow">
+      <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+    </div>
+  </section>
+
+  <!-- 场景 4：一生陪伴 -->
+  <section class="scene story-scene" id="scene-companion">
+    <div class="scene-bg" style="background-image:url('assets/images/scene-companion.jpg')"></div>
+    <div class="click-hint" id="hint-companion">👆 点击画面，感受陪伴的力量</div>
+    <div class="story-overlay">
+      <div class="story-text-box" id="story-companion-box">
+        <h3>💛 一生的陪伴</h3>
+        <p>从幼年到老年，它们用短暂的一生陪伴我们走过漫长的岁月。它们不会说话，却总能在你最需要的时候，默默蜷在你身旁。养一只宠物，是一份十几年的承诺——无论搬家、结婚还是生子，请永远不要放弃它。</p>
+        <div class="story-quote">"它用一生等你回家，请你也用一生守护它。"</div>
+      </div>
+    </div>
+    <div class="scroll-arrow">
+      <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+    </div>
+  </section>
+
+  <!-- 场景 5：流浪关怀 -->
+  <section class="scene story-scene" id="scene-stray">
+    <div class="scene-bg" style="background-image:url('assets/images/scene-stray.jpg')"></div>
+    <div class="click-hint" id="hint-stray">👆 点击画面，了解流浪动物现状</div>
+    <div class="story-overlay">
+      <div class="story-text-box" id="story-stray-box">
+        <h3>🌧️ 流浪动物关怀</h3>
+        <p>据估计，中国有超过 5000 万只流浪猫狗。它们在寒冬中瑟瑟发抖，在车流中惊慌奔逃。每一次随手投喂、每一次帮助绝育、每一次转发领养信息，都可能改变一个小生命的命运。</p>
+        <div class="story-quote">"也许我们无法拯救所有，但对被拯救的那一个，意味着全部。"</div>
+      </div>
+    </div>
+    <div class="scroll-arrow">
+      <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+    </div>
+  </section>
+
+  <!-- 场景 6：视频模块 -->
+  <section class="scene video-scene" id="scene-video">
+    <div class="video-container">
+      <div class="video-card">
+        <div style="position:relative">
+          <video src="assets/video/pet-adopt.mp4" muted playsinline preload="metadata" poster="assets/images/scene-adopt.jpg" loop></video>
+          <div class="video-play-overlay" data-video="0">
+            <div class="play-icon"></div>
+          </div>
+        </div>
+        <div class="video-caption">🎬 领养日记：遇见你的那一天</div>
+      </div>
+      <div class="video-card">
+        <div style="position:relative">
+          <video src="assets/video/pet-rescue.mp4" muted playsinline preload="metadata" poster="assets/images/scene-stray.jpg" loop></video>
+          <div class="video-play-overlay" data-video="1">
+            <div class="play-icon"></div>
+          </div>
+        </div>
+        <div class="video-caption">🎬 救助纪实：从流浪到温暖</div>
+      </div>
+    </div>
+    <div class="scroll-arrow">
+      <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+    </div>
+  </section>
+
+  <!-- 场景 7：组图画廊 -->
+  <section class="scene scene-wide gallery-scene" id="scene-gallery">
+    <div class="scene-bg"></div>
+    <div class="gallery-wrapper">
+      <h2 class="gallery-title">萌宠画廊 · 每一张都是治愈</h2>
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gallery-item" data-index="0"><img src="assets/images/gallery-cat1.jpg" alt="白色波斯猫" loading="lazy"></div>
+        <div class="gallery-item" data-index="1"><img src="assets/images/gallery-dog1.jpg" alt="柯基犬" loading="lazy"></div>
+        <div class="gallery-item" data-index="2"><img src="assets/images/gallery-cat2.jpg" alt="黑色小猫" loading="lazy"></div>
+        <div class="gallery-item" data-index="3"><img src="assets/images/gallery-dog2.jpg" alt="金毛犬" loading="lazy"></div>
+        <div class="gallery-item" data-index="4"><img src="assets/images/gallery-cat3.jpg" alt="橘猫" loading="lazy"></div>
+        <div class="gallery-item" data-index="5"><img src="assets/images/gallery-dog3.jpg" alt="柴犬" loading="lazy"></div>
+        <div class="gallery-item" data-index="6"><img src="assets/images/gallery-rabbit.jpg" alt="兔子" loading="lazy"></div>
+        <div class="gallery-item" data-index="7"><img src="assets/images/gallery-catdog.jpg" alt="猫狗同眠" loading="lazy"></div>
+        <div class="gallery-item" data-index="8"><img src="assets/images/gallery-hamster.jpg" alt="仓鼠" loading="lazy"></div>
+        <div class="gallery-item" data-index="9"><img src="assets/images/gallery-bird.jpg" alt="小鸟" loading="lazy"></div>
+        <div class="gallery-item" data-index="10"><img src="assets/images/gallery-kitten.jpg" alt="小橘猫" loading="lazy"></div>
+        <div class="gallery-item" data-index="11"><img src="assets/images/gallery-puppy.jpg" alt="柴犬幼犬" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="scroll-arrow">
+      <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+    </div>
+  </section>
+
+  <!-- 场景 8：文章模块 -->
+  <section class="scene scene-wide article-scene" id="scene-article">
+    <div class="article-wrapper">
+      <!-- 文章 1 -->
+      <div class="article-card fade-in-left">
+        <h2>领养，是一场双向奔赴</h2>
+        <div class="article-meta">📖 深度阅读 · 约 3 分钟</div>
+        <img src="assets/images/scene-adopt.jpg" alt="领养" loading="lazy">
+        <p>每年，全国各地的动物收容所都会迎来数以万计的流浪猫狗。它们中有的曾经有过家，因为主人搬家、过敏、或者"不想养了"而被遗弃；有的从出生起就在街头流浪，从未感受过家的温暖。</p>
+        <div class="article-quote">"当你选择领养而非购买，你不仅给了一个生命第二次机会，也向世界传递了一个信号：生命不是商品。"</div>
+        <p>领养前，请做好充分准备。了解不同品种的性格特点和护理需求，评估自己的经济能力和时间精力。一只猫的平均寿命是 15-20 年，一只狗的平均寿命是 10-15 年——这意味着十几年的陪伴与责任。</p>
+        <p>很多人担心领养的动物"不好养"或"有问题"。事实上，收容所的工作人员会对每只动物进行健康检查和性格评估。许多被领养的毛孩子，因为经历过失去，反而更加珍惜新家，更加忠诚和依赖主人。</p>
+        <p>如果你还没有准备好领养，也可以通过其他方式帮助它们：成为志愿者、捐赠物资、转发领养信息，甚至只是在路边给流浪猫放一碗水。每一个小小的善举，都可能改变一个生命的轨迹。</p>
+      </div>
+      <!-- 文章 2 -->
+      <div class="article-card fade-in-left" style="transition-delay:0.2s">
+        <h2>科学喂养：你真的会养宠物吗？</h2>
+        <div class="article-meta">📖 深度阅读 · 约 3 分钟</div>
+        <img src="assets/images/scene-feeding.jpg" alt="科学喂养" loading="lazy">
+        <p>"它什么都吃"——这可能是最危险的养宠误区。很多看似无害的人类食物，对宠物来说却是致命毒药。巧克力中的可可碱会导致狗中毒，葡萄和葡萄干可能引发肾衰竭，洋葱和大蒜会破坏红细胞。</p>
+        <div class="article-quote">"爱不是给它吃你觉得好吃的东西，而是给它吃对它真正好的东西。"</div>
+        <p>科学喂养的第一步是选择合适的主粮。幼年期需要高蛋白、高热量的幼猫/幼犬粮；成年后应根据体重、活动量和健康状况调整。老年宠物则需要低脂、易消化的配方。切记不要频繁更换粮食品牌，以免引起肠胃不适。</p>
+        <p>除了饮食，定期体检同样重要。建议每年至少进行一次全面体检，包括血常规、生化检查和口腔检查。按时接种疫苗、定期驱虫（体内每 3 个月一次，体外每月一次）是预防疾病的基础。</p>
+        <p>最后，别忘了心理健康。宠物也会感到孤独、焦虑和抑郁。每天抽出时间陪它们玩耍，提供丰富的环境刺激（猫爬架、益智玩具等），让它们的身心都得到充分的满足。一个快乐的毛孩子，才是一个健康的毛孩子。</p>
+      </div>
+    </div>
+    <div class="scroll-arrow">
+      <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+    </div>
+  </section>
+
+  <!-- 场景 9：互动小游戏（领养测验） -->
+  <section class="scene quiz-scene" id="scene-quiz">
+    <div class="quiz-container" id="quiz-container">
+      <div id="quiz-body">
+        <div class="quiz-title">🐾 领养适配小测验</div>
+        <div class="quiz-subtitle">回答 5 个小问题，看看哪种毛孩子最适合你！</div>
+        <div class="quiz-progress"><div class="quiz-progress-bar" id="quiz-progress-bar"></div></div>
+        <div class="quiz-question" id="quiz-question"></div>
+        <div class="quiz-options" id="quiz-options"></div>
+      </div>
+      <div class="quiz-result" id="quiz-result">
+        <div class="quiz-badge" id="quiz-badge"></div>
+        <h3 id="result-title"></h3>
+        <p id="result-desc"></p>
+        <div>
+          <button class="quiz-btn quiz-btn-primary" id="quiz-retry">再玩一次</button>
+          <button class="quiz-btn quiz-btn-secondary" id="quiz-share">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-arrow">
+      <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+    </div>
+  </section>
+
+  <!-- 场景 10：结尾 / 公益倡议 -->
+  <section class="scene ending-scene" id="scene-ending">
+    <div class="scene-bg"></div>
+    <div class="ending-content">
+      <div class="ending-title">爱，是一生的承诺</div>
+      <div class="ending-text">
+        感谢你看到这里。<br>
+        每一个小生命都值得被温柔以待。<br>
+        领养代替购买，科学喂养，责任陪伴。<br>
+        让我们一起，成为更好的"铲屎官"。
+      </div>
+      <button class="ending-pledge-btn" id="pledge-btn">🐾 我愿意成为更负责的铲屎官</button>
+    </div>
+  </section>
+
+</div><!-- /scroll-wrapper -->
+
+<!-- 灯箱 -->
+<div id="lightbox">
+  <button id="lightbox-close">✕</button>
+  <button class="lightbox-arrow prev" id="lightbox-prev">‹</button>
+  <button class="lightbox-arrow next" id="lightbox-next">›</button>
+  <img id="lightbox-img" src="" alt="">
+  <div id="lightbox-nav"></div>
+</div>
+
+<!-- 徽章弹窗 -->
+<div id="pledge-modal">
+  <div class="pledge-card">
+    <div class="pledge-badge">🏅</div>
+    <h3>恭喜获得「爱心铲屎官」徽章！</h3>
+    <p>你已郑重承诺：用爱与责任，守护每一个小生命。<br>长按截图保存，分享给更多人吧！</p>
+    <button class="pledge-close" id="pledge-close">我知道了</button>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
